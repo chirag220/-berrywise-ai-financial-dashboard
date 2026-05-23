@@ -1,0 +1,33 @@
+{
+  "name": "berrywise-ai-financial-dashboard",
+  "version": "1.0.0",
+  "description": "A premium AI-powered financial analytics dashboard with real-time stock market insights, investment analytics, and AI assistant",
+  "type": "module",
+  "scripts": {
+    "frontend:install": "cd frontend && npm install",
+    "backend:install": "cd backend && npm install",
+    "install": "npm run frontend:install && npm run backend:install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "backend:build": "cd backend && npm run build",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "build": "npm run frontend:build && npm run backend:build",
+    "start": "npm run backend:build && node backend/dist/server.js"
+  },
+  "keywords": [
+    "financial-dashboard",
+    "analytics",
+    "stock-market",
+    "investment",
+    "ai",
+    "react",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "Berrywise",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
